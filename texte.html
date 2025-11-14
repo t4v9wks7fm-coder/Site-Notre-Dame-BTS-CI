@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTS Commerce International - Notre-Dame Toulon</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.7;
+            color: #2c3e50;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #3498db;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            color: #2c3e50;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-left: 15px;
+            border-left: 4px solid #3498db;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .intro-section {
+            background-color: #ecf0f1;
+            padding: 25px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+
+        .highlight-box {
+            background-color: #e8f4f8;
+            border-left: 4px solid #3498db;
+            padding: 20px;
+            margin: 25px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        thead {
+            background-color: #3498db;
+            color: white;
+        }
+
+        th {
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+
+        tbody tr:hover {
+            background-color: #f8f9fa;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #fafafa;
+        }
+
+        .note {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            font-style: italic;
+            margin-top: 15px;
+        }
+
+        ul {
+            margin: 20px 0;
+            padding-left: 40px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .cta-box {
+            background-color: #3498db;
+            color: white;
+            padding: 30px;
+            border-radius: 5px;
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .cta-box h2 {
+            color: white;
+            border: none;
+            padding: 0;
+            margin: 0 0 15px 0;
+        }
+
+        .cta-box p {
+            margin: 10px 0;
+            text-align: center;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: white;
+            color: #3498db;
+            padding: 12px 35px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #ecf0f1;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .download-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .download-btn:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(52, 152, 219, 0.4);
+        }
+
+        .image-placeholder {
+            background: linear-gradient(135deg, #e8f4f8 0%, #d6eaf8 100%);
+            border: 2px dashed #3498db;
+            border-radius: 5px;
+            padding: 60px 20px;
+            text-align: center;
+            margin: 30px 0;
+            color: #5a6c7d;
+            font-style: italic;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .image-placeholder::before {
+            content: '📷';
+            font-size: 3rem;
+            display: block;
+            margin-bottom: 15px;
+            opacity: 0.5;
+        }
+
+        .image-placeholder strong {
+            display: block;
+            color: #3498db;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            font-style: normal;
+        }
+
+        .image-placeholder small {
+            display: block;
+            font-size: 0.85rem;
+            color: #7f8c8d;
+            margin-top: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px 15px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.4rem;
+            }
+
+            table {
+                font-size: 0.9rem;
+            }
+
+            th, td {
+                padding: 10px 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>BTS Commerce International</h1>
+
+        <div class="image-placeholder">
+            <strong>📸 Image d'en-tête</strong>
+            <p>Bannière ou photo de présentation du BTS Commerce International</p>
+            <small>Dimensions recommandées : 1200 x 400 pixels</small>
+        </div>
+
+        <div class="intro-section">
+            <p>Le titulaire de ce BTS travaille généralement pour une société de négoce, une entreprise industrielle ou commerciale, voire un organisme de conseil et d'appui (Chambre de commerce et d'industrie, collectivités territoriales…).</p>
+            
+            <p>Il assure une veille permanente sur les marchés étrangers afin de préparer au mieux les décisions commerciales. Il prospecte à l'achat et à la vente, élabore des offres, vend et participe au processus de négociation à l'achat. Il assure le suivi administratif et commercial des ventes et des achats et coordonne les services support et les prestataires extérieurs.</p>
+            
+            <p>Travailler dans un contexte pluriculturel implique la maîtrise d'au moins deux langues dont l'anglais, l'utilisation permanente des technologies de l'information et de la communication, des déplacements à l'étranger, ainsi que le respect de la législation, des règles d'éthique et de déontologie.</p>
+        </div>
+
+        <div class="highlight-box">
+            <strong>La durée de formation est de 2 ans dont 16 semaines en entreprise.</strong>
+        </div>
+
+        <div class="image-placeholder">
+            <strong>📸 Photo récente de la classe</strong>
+            <p>Photo de groupe des étudiants en BTS Commerce International</p>
+            <small>Dimensions recommandées : 900 x 600 pixels</small>
+        </div>
+
+        <h2>Stages en entreprise</h2>
+        <p>Les étudiants en STS Commerce International ont l'opportunité de réaliser deux stages en entreprise :</p>
+        <ul>
+            <li>Un stage en première année</li>
+            <li>Un stage en deuxième année</li>
+        </ul>
+
+        <div class="image-placeholder">
+            <strong>📸 Photo d'étudiants en stage à l'international</strong>
+            <p>Image illustrant l'expérience internationale (aéroport, entreprise à l'étranger, etc.)</p>
+            <small>Dimensions recommandées : 900 x 500 pixels</small>
+        </div>
+
+        <h2>Programme et évaluations</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Matières</th>
+                    <th>Formes d'évaluation</th>
+                    <th>Coefficients</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Culture générale et expression</td>
+                    <td>Ponctuelle**</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>Langue Vivante B</td>
+                    <td>Ponctuelle**</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>Culture Economique, Juridique et Managériale</td>
+                    <td>Ponctuelle**</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td>Relation commerciale interculturelle en anglais et en français</td>
+                    <td>CCF*</td>
+                    <td>7</td>
+                </tr>
+                <tr>
+                    <td>Mise en œuvre des opérations internationales</td>
+                    <td>Ponctuelle**</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td>Développement commercial international</td>
+                    <td>CCF*</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>Communication en LV3 (facultatif)</td>
+                    <td>Ponctuelle**</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>Valorisation de l'année de césure</td>
+                    <td>CCF*</td>
+                    <td>1</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="note">
+            <p>*Les épreuves en CCF (contrôle en cours de formation) sont évaluées en cours de deuxième année, par les enseignants ainsi que des professionnels.</p>
+            <p>**Les épreuves ponctuelles se déroulent au cours de la même semaine, généralement au mois de mai (de la deuxième année).</p>
+        </div>
+
+        <h2>Après le BTS</h2>
+        <p>A l'issue de leur formation, les étudiants peuvent choisir de poursuivre leurs études (universités, écoles de commerce, IAE), ou bien d'intégrer le marché du travail, en France ou à l'étranger.</p>
+
+        <div class="image-placeholder">
+            <strong>📸 Photo des locaux / salles de classe</strong>
+            <p>Salle de cours, espace de travail ou infrastructure de l'établissement</p>
+            <small>Dimensions recommandées : 900 x 500 pixels</small>
+        </div>
+
+        <h2>Exemples de métiers</h2>
+        <ul>
+            <li>Assistant export</li>
+            <li>Assistant import</li>
+            <li>Chargé de clientèle internationale</li>
+            <li>Commercial export</li>
+            <li>Prospecteur international</li>
+            <li>Agent de transit</li>
+            <li>Responsable des achats internationaux</li>
+        </ul>
+
+        <div class="cta-box">
+            <h2>Candidatures</h2>
+            <p>Candidatures sur <strong>www.parcoursup.fr</strong></p>
+            <p>Les étudiants sont recrutés sur dossier (bulletins du lycée, résultats du baccalauréat, et éventuellement de l'université, CV et lettre de motivation).</p>
+            <p>La formation est ouverte à tous types de profils : baccalauréats généraux, technologiques ou professionnels.</p>
+            <a href="https://www.parcoursup.fr" target="_blank" class="cta-button">Accéder à Parcoursup</a>
+        </div>
+    </div>
+
+    <button class="download-btn" id="downloadBtn">📥 Télécharger la page</button>
+
+    <script>
+        document.getElementById('downloadBtn').addEventListener('click', function() {
+            const htmlContent = document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'BTS-Commerce-International-Notre-Dame-Toulon.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            
+            this.innerHTML = '✅ Téléchargé !';
+            setTimeout(() => {
+                this.innerHTML = '📥 Télécharger la page';
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
